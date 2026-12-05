@@ -3,7 +3,7 @@ import React from "react";
 import { GoogleGenerativeAI } from "@google/generative-ai";
 import MarkDown from "react-markdown";
 
-const mySecretKey = "AQ.Ab8RN6L3b088huBZG5fsxjIhpqUg0mg5Dyc1sO7Ah2Nys72j7g";
+const mySecretKey = "put your api key here";
 const ai = new GoogleGenerativeAI(mySecretKey);
 
 export default function RecipeIsShown(prop) {

@@ -5,7 +5,7 @@ import "./App.css";
 
 const root = createRoot(document.getElementById("root"));
 root.render(
-  <div className=" bg-[#101044]  min-h-screen min-w-screen flex items-center justify-center">
+  <div className=" bg-[#101044]  min-h-screen min-w-screen flex items-center justify-center ">
     <App />
   </div>,
 );

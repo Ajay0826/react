@@ -10,6 +10,7 @@ export default function Form(prop) {
       console.log(value + "  of the input ");
       prop.addItemtoList(value);
       prop.getrecipebtnfun();
+      e.currentTarget.reset();
     }
   }
 

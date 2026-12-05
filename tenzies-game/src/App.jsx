@@ -61,7 +61,7 @@ export default function App() {
           current value between rolls.
         </p>
       </div>
-      <div className="grid grid-cols-5 gap-5">{diceElements}</div>
+      <div className="grid grid-cols-5 gap-5 max-md:gap-2">{diceElements}</div>
       <button
         ref={buttonRef}
         className="border rounded-2xl p-3 min-w-20 bg-blue-600 text-white font-semibold hover:bg-blue-700 active:bg-blue-800 focus:outline-none focus:ring focus:ring-blue-300 text-nowrap"

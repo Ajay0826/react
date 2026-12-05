@@ -166,3 +166,23 @@ ol {
   justify-content: center;
   margin-top: 5px;
 }
+
+@media (max-width: 767px) {
+  header,
+  .main-container {
+    min-width: 100%;
+  }
+  .form-container {
+    flex-direction: column;
+    align-items: center;
+    margin-left: 0;
+    gap: 10px;
+  }
+  .ingredient-btn {
+    width: 100%;
+  }
+  .ingredient-list-section {
+    transform: translateX(0);
+    align-items: center;
+  }
+}
